@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Navbar from "./components/Navbar/Navbar";
-import SideNav from "./components/SideNav/SideNav";
+
 import Hero from "./components/Hero/Hero";
 import Skills from "./components/Skills/Skills";
 import Projects from "./components/Projects/Projects";
@@ -58,7 +58,7 @@ export default function App() {
       <StarField density={0.00015} />
       <Navbar />
       <MobileMenu/>
-      <SideNav />
+      
       <main>
         <Hero onIntroComplete={() => setIntroFinished(true)} />
         <Skills />

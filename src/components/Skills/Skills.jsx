@@ -13,7 +13,7 @@ const orbitSkills = [
     { name: "GitHub", icon: "GH", className: "github", x: "28%", y: "87%" },
     { name: "CSS", icon: "3", className: "css", x: "17%", y: "65%" },
     { name: "HTML", icon: "5", className: "html", x: "23%", y: "44%" },
-    { name: "GSAP", icon: "ϟ", className: "gsap", x: "10%", y: "27%" },
+    { name: "Motion", icon: "M*", className: "gsap", x: "10%", y: "27%" },
 ];
 
 const categories = [
@@ -27,7 +27,7 @@ const categories = [
             ["JavaScript", "85%"],
             ["HTML", "95%"],
             ["CSS", "90%"],
-            ["Tailwind CSS", "50%"],
+            ["Motion", "60%"],
         ],
     },
     {
@@ -49,11 +49,11 @@ const categories = [
         subtitle: "",
         icon: "</>",
         skills: [
-            ["Java", "85%"],
-            ["Python", "60%"],
             ["C++", "80%"],
             ["C", "80%"],
             ["JavaScript", "85%"],
+            ["Java Basic", "85%"],
+            ["Python Basic", "60%"],
         ],
     },
     {
@@ -64,9 +64,8 @@ const categories = [
         skills: [
             ["Git & GitHub", "70%"],
             ["VS Code", "90%"],
-            ["Framer Motion", "60%"],
-            ["Figma", "30%"],
             ["Android Studio", "50%"],
+            ["Excel Sheet", "30%"],
         ],
     },
 ];

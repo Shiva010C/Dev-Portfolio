@@ -3,21 +3,21 @@ import { motion, AnimatePresence } from "framer-motion";
 import styles from "./Hero.module.css";
 
 const roles = [
-    "BUILDING DIGITAL WORLDS_",
-    "CRAFTING WEB EXPERIENCES_",
-    "BUILDING ANDROID APPS_",
-    "EXPLORING GAME DEVELOPMENT_",
+    "REACT ● JAVASCRIPT ● NODE.JS",
+    "CRAFTING WEB EXPERIENCES",
+    "BUILDING INTERACTIVE SOLUTIONS",
+
 ];
 
-const stack = ["React", "Java", "C++"];
+const stack = ["React", "JS", "C++"];
 
 function Hero() {
     const [roleIndex, setRoleIndex] = useState(0);
-   const [bootComplete, setBootComplete] = useState(false);
-const [introFinished, setIntroFinished] = useState(false);
+    const [bootComplete, setBootComplete] = useState(false);
+    const [introFinished, setIntroFinished] = useState(false);
     const [mouse, setMouse] = useState({ x: 0, y: 0 });
 
-    
+
 
     /* ================================
        ROLE TEXT LOOP
@@ -36,48 +36,48 @@ const [introFinished, setIntroFinished] = useState(false);
     ================================= */
 
     useEffect(() => {
-  // Boot screen complete
-  const bootTimer = setTimeout(() => {
-    setBootComplete(true);
-  }, 1600);
+        // Boot screen complete
+        const bootTimer = setTimeout(() => {
+            setBootComplete(true);
+        }, 1600);
 
-  // Complete Hero entry animation
-  const introTimer = setTimeout(() => {
-    setIntroFinished(true);
-  }, 2400);
+        // Complete Hero entry animation
+        const introTimer = setTimeout(() => {
+            setIntroFinished(true);
+        }, 2400);
 
-  return () => {
-    clearTimeout(bootTimer);
-    clearTimeout(introTimer);
-  };
-}, []);
+        return () => {
+            clearTimeout(bootTimer);
+            clearTimeout(introTimer);
+        };
+    }, []);
 
-useEffect(() => {
-  if (introFinished) {
-    document.documentElement.style.overflow = "";
-    document.body.style.overflow = "";
+    useEffect(() => {
+        if (introFinished) {
+            document.documentElement.style.overflow = "";
+            document.body.style.overflow = "";
 
-    document.documentElement.style.touchAction = "";
-    document.body.style.touchAction = "";
+            document.documentElement.style.touchAction = "";
+            document.body.style.touchAction = "";
 
-    return;
-  }
+            return;
+        }
 
-  // 🔒 Hero entry animation ke time scroll lock
-  document.documentElement.style.overflow = "hidden";
-  document.body.style.overflow = "hidden";
+        // 🔒 Hero entry animation ke time scroll lock
+        document.documentElement.style.overflow = "hidden";
+        document.body.style.overflow = "hidden";
 
-  document.documentElement.style.touchAction = "none";
-  document.body.style.touchAction = "none";
+        document.documentElement.style.touchAction = "none";
+        document.body.style.touchAction = "none";
 
-  return () => {
-    document.documentElement.style.overflow = "";
-    document.body.style.overflow = "";
+        return () => {
+            document.documentElement.style.overflow = "";
+            document.body.style.overflow = "";
 
-    document.documentElement.style.touchAction = "";
-    document.body.style.touchAction = "";
-  };
-}, [introFinished]);
+            document.documentElement.style.touchAction = "";
+            document.body.style.touchAction = "";
+        };
+    }, [introFinished]);
 
     /* ================================
        MOUSE PARALLAX
@@ -142,16 +142,8 @@ useEffect(() => {
                 }}
                 transition={{ duration: 0.7 }}
             >
-                <div className={styles.sectionCode}>
-                    <span>01</span>
-                    <i />
-                    <span>INTRO</span>
-                </div>
 
-                <div className={styles.systemStatus}>
-                    <span className={styles.statusDot} />
-                    SYSTEM ONLINE
-                </div>
+
             </motion.div>
 
             {/* =================================
@@ -204,7 +196,7 @@ useEffect(() => {
                         duration: 0.9,
                         delay: 0.25,
                     }}
-                    
+
                 >
                     <div className={styles.helloLine}>
                         <span />
@@ -250,6 +242,7 @@ useEffect(() => {
                         </AnimatePresence>
                     </div>
 
+                   
                     <p className={styles.description}>
                         Software developer focused on building
                         interactive digital experiences across web,
@@ -262,7 +255,7 @@ useEffect(() => {
                         <motion.button
                             type="button"
                             className={styles.primaryButton}
-                            onClick={() => scrollTo("projects")}
+                            onClick={() => scrollTo("Projects")}
                             whileHover={{ scale: 1.03 }}
                             whileTap={{ scale: 0.97 }}
                         >
@@ -273,7 +266,7 @@ useEffect(() => {
                         <motion.button
                             type="button"
                             className={styles.secondaryButton}
-                            onClick={() => scrollTo("contact")}
+                            onClick={() => scrollTo("Contact")}
                             whileHover={{ scale: 1.03 }}
                             whileTap={{ scale: 0.97 }}
                         >
@@ -361,7 +354,7 @@ useEffect(() => {
 
                     <div className={styles.visualLabel}>
                         <span>IDENTITY</span>
-                        <strong>DEVELOPER_01</strong>
+                        <strong>MERN STACK DEVELOPER</strong>
                     </div>
 
                     {/* Floating data */}
@@ -377,8 +370,11 @@ useEffect(() => {
                             ease: "easeInOut",
                         }}
                     >
-                        <small>SYSTEM</small>
-                        <strong>ONLINE</strong>
+                        <span className={styles.statusDot} />
+                        <div>
+                            <small>SYSTEM</small>
+                            <strong>ONLINE</strong>
+                        </div>
                     </motion.div>
 
                     <motion.div
@@ -427,15 +423,13 @@ useEffect(() => {
                     delay: 1,
                 }}
             >
-                <div className={styles.coordinates}>
-                    <span>DEV.SIGNAL</span>
-                    <span>CS / WEB / MOBILE</span>
-                </div>
+
+
 
                 <button
                     type="button"
                     className={styles.scrollIndicator}
-                    onClick={() => scrollTo("skills")}
+                    onClick={() => scrollTo("Skills")}
                 >
                     <span>SCROLL TO EXPLORE</span>
 
@@ -453,10 +447,6 @@ useEffect(() => {
                     </motion.b>
                 </button>
 
-                <div className={styles.coordinates}>
-                    <span>STATUS</span>
-                    <span>READY_</span>
-                </div>
             </motion.div>
         </section>
     );

@@ -126,9 +126,9 @@
 
   width: 100%;
 
-  height: 46vh;
+  height: 42vh;
 
-  min-height: 300px;
+  min-height: 260px;
 
   max-height: 450px;
 
@@ -204,8 +204,6 @@
 
   overflow: hidden;
 
-  padding: 10px 0;
-
   box-sizing: border-box;
 
   cursor: grab;
@@ -242,12 +240,12 @@
   position: absolute;
 
   left: 0;
-  top: 10px;
+  top: 2px;
 
   width: 420vw;
 
   height:
-    calc(100% - 22px);
+    calc(100% - 5px);
 
   display: flex;
 
@@ -810,36 +808,28 @@
 
   box-sizing: border-box;
 }
+.bookPageLeft {
+  position: relative;
+
+  min-width: 0;
+
+  padding:
+    8px 10px;
+
+  box-sizing: border-box;
+}
 
 
 /* =========================================================
    IMAGE
    ========================================================= */
 
-.pageNumber {
-  position: absolute;
-
-  right: 17px;
-  top: 12px;
-
-  color:
-    rgba(255,
-      255,
-      255,
-      0.2);
-
-  font-family:
-    "JetBrains Mono",
-    monospace;
-
-  font-size: 8px;
-}
 
 .projectImageFrame {
   position: relative;
 
   width: 100%;
-  height: 180px;
+  height: 202px;
 
   overflow: hidden;
 
@@ -1128,39 +1118,6 @@
 
 
 /* =========================================================
-   BOTTOM INFO
-   ========================================================= */
-
-.bottomInfo {
-  width:
-    min(820px,
-      88vw);
-
-  margin:
-    10px auto 0;
-
-  display: flex;
-
-  justify-content:
-    space-between;
-
-  color:
-    rgba(255,
-      255,
-      255,
-      0.22);
-
-  font-family:
-    "JetBrains Mono",
-    monospace;
-
-  font-size: 7px;
-
-  letter-spacing: 0.14em;
-}
-
-
-/* =========================================================
    TABLET
    ========================================================= */
 
@@ -1181,7 +1138,7 @@
   }
 
   .book {
-    min-height: 205px;
+    min-height: 180px;
   }
 }
 
@@ -1277,12 +1234,6 @@
     display: none;
   }
 
-
-  .bottomInfo {
-    width: 94vw;
-
-    font-size: 6px;
-  }
 }
 
 

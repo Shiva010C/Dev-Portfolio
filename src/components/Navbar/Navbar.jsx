@@ -73,12 +73,11 @@ export default function Navbar() {
         }}
       >
         <span className={styles.logoMain}>
-          <span className={styles.logoLetter}>S</span><span className={styles.logoLetter}>M</span>
+          
+          <span className={styles.logoLetterS}>S</span><span className={styles.logoLetterM}>M</span>
         </span>
 
-        <span className={styles.logoCode}>
-          _01
-        </span>
+       
       </motion.a>
 
       {/* CENTER — NAVIGATION */}
@@ -137,8 +136,10 @@ export default function Navbar() {
           delay: 3.1,
         }}
       >
+        <b>⌈</b>
         <span>RESUME</span>
-        <b>↗</b>
+        <b>⇲</b>
+        <b>⌋</b>
       </motion.a>
     </motion.header>
   );

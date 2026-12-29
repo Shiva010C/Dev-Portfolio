@@ -1024,16 +1024,9 @@ function ProjectBook({
 
                 <div
                     className={
-                        styles.bookPage
+                        styles.bookPageLeft
                     }
                 >
-                    <div
-                        className={
-                            styles.pageNumber
-                        }
-                    >
-                        {project.number}
-                    </div>
 
                     <div
                         className={
@@ -1449,42 +1442,6 @@ export default function Projects() {
                 }
             />
 
-            {/* =================================================
-          BOTTOM
-      ================================================= */}
-
-            <div
-                className={
-                    styles.bottomInfo
-                }
-            >
-                <span>
-                    {String(
-                        projects.findIndex(
-                            (p) =>
-                                p.id ===
-                                activeProject
-                        ) + 1
-                    ).padStart(
-                        2,
-                        "0"
-                    )}
-
-                    {" / "}
-
-                    {String(
-                        projects.length
-                    ).padStart(
-                        2,
-                        "0"
-                    )}
-                </span>
-
-                <span>
-                    DRAG THE BELT TO
-                    EXPLORE
-                </span>
-            </div>
         </section>
     );
 }
